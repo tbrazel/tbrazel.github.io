@@ -11,8 +11,15 @@
   list-style-position: inside;
 }
 
-.research-summary > summary:hover {
-  color: var(--link-hover-color);
+/* match the theme's link hover (Chirpy %link-hover) */
+.research-summary > summary > span {
+  border-bottom: 1px solid transparent;
+  transition: all 0.3s ease-in-out;
+}
+
+.research-summary > summary:hover > span {
+  color: #d2603a;
+  border-bottom-color: #d2603a;
 }
 
 .research-summary[open] > summary {
@@ -55,8 +62,15 @@
   line-height: 1.2;
 }
 
-.research-tab-list label:hover {
-  color: var(--link-hover-color);
+/* match the theme's link hover (Chirpy %link-hover) */
+.research-tab-list label > span {
+  border-bottom: 1px solid transparent;
+  transition: all 0.3s ease-in-out;
+}
+
+.research-tab-list label:hover > span {
+  color: #d2603a;
+  border-bottom-color: #d2603a;
 }
 
 #for-experts:focus-visible ~ .research-tab-list label[for="for-experts"],

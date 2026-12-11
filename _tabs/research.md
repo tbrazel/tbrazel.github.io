@@ -10,15 +10,15 @@ math: true
 
 
 <details class="research-summary">
-  <summary>Research summary</summary>
+  <summary><span>Research summary</span></summary>
 <div class="research-tabs">
   <input type="radio" id="for-non-mathematicians" name="research-topic" checked>
   <input type="radio" id="for-experts" name="research-topic">
   
 
   <div class="research-tab-list" aria-label="Research topics">
-    <label for="for-non-mathematicians">For non-mathematicians</label>
-    <label for="for-experts">For mathematicians</label>
+    <label for="for-non-mathematicians"><span>For non-mathematicians</span></label>
+    <label for="for-experts"><span>For mathematicians</span></label>
     
   </div>
 
