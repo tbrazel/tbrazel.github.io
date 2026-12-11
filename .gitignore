@@ -1,5 +1,6 @@
 .DS_Store
 _site/
+.jekyll-cache/
 # Talks are built from talks/_src/<name> by tools/build-talks.sh (CI does this on push)
 talks/*
 !talks/_src/

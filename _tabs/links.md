@@ -7,7 +7,7 @@ toc: true
 # show_meta: false
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/link_page_style.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/links.css' | relative_url }}">
 
 
 Start here: <a href="https://g4m.code4math.org/g4m.html" target="_blank">GitHub for mathematicians</a>

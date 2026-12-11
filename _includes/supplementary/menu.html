@@ -1,7 +1,7 @@
 <a href="/supplementary/">all supplementary pages:</a>
 
 <ul>
-  {%- for item in site.data.supplementary_menu -%}
+  {%- for item in site.data.supplementary.menu -%}
     <li>
       <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
       {%- if item.children -%}

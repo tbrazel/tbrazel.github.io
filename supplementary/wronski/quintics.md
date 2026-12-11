@@ -9,7 +9,7 @@ math: true
 
 See also [Frank's page](https://franksottile.github.io/research/pages/inflected/Quintics/9flexes.html)
 
-{% include render_table.html
+{% include supplementary/render_table.html
    columns=site.data.supplementary.wronski.quintic_web_columns
    rows=site.data.supplementary.wronski.quintic_web_rows
    sort_by="id"

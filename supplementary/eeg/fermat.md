@@ -43,7 +43,7 @@ An infamous cubic surface is the *Fermat*, defined by the equation $$X_0^3 + X_1
 ## Lines
 The lines on the Fermat admit very easy formulas. Although the automorphism group is much larger, we graph them together with their isotropy as a subgroup of $$S_4$$ -- this is to mirror the computations found in [B25] and [BR25]. In the following, let $$\zeta$$ denote a primitive 6th root of unity. We describe the lines in terms of parametric coordinates $$[s:t]\in \mathbb{P}^1$$.
 
-{% include render_table.html
+{% include supplementary/render_table.html
    columns=site.data.supplementary.eeg.cubic_surfaces.fermat_cols
    rows=site.data.supplementary.eeg.cubic_surfaces.fermat_rows
    sort_by="number"
@@ -53,7 +53,7 @@ The lines on the Fermat admit very easy formulas. Although the automorphism grou
 
 The (complement of the) adjacency matrix of the lines above is [available here]({% link assets/raw_data/fermat_adjacency_matx.txt %}). We can present the Weyl group of $$E_6$$ as a subgroup of $$S_{27}$$ in a few ways, either via monodromy computations or just by extracting the automorphism group of the Schläfli graph described by the adjacency matrix above using [nauty](https://pallini.di.uniroma1.it/) or any similar tool. The generators for $$W(E_6)$$ as a symmetric subgroup are the following:
 
-{% include render_table.html
+{% include supplementary/render_table.html
    columns=site.data.supplementary.eeg.cubic_surfaces.WE6_fermat_cols
    rows=site.data.supplementary.eeg.cubic_surfaces.WE6_fermat_rows
    sort_by="number"
@@ -65,7 +65,7 @@ Note that every automorphism of $$W(E_6)$$ is inner, so we can extract conjugacy
 
 In any case we can graph the adjacency matrix and get the (complement of the) Schläfli graph. The colors correspond to the symmetries of the lines under the $$S_4$$ action.
 
-{% include schlafli_graph.html matrix=page.matrix groups=page.groups title="Fermat cubic surface adjacency graph" %}
+{% include supplementary/schlafli_graph.html matrix=page.matrix groups=page.groups title="Fermat cubic surface adjacency graph" %}
 
 
 ## Tritangents

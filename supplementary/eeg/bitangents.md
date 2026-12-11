@@ -13,7 +13,7 @@ $$W(E_7) \cong W^+(E_7)\times \{+1,-1\}$$. The Galois group of bitangents is thi
 
 Listed below are the 12 automorphism groups, a picture of the real bitangents where available, and some info about how the group sits inside the Galois group of the problem.
 
-{% include render_table.html
+{% include supplementary/render_table.html
    columns=site.data.supplementary.eeg.quartics.column_data
    rows=site.data.supplementary.eeg.quartics.row_data
    sort_by="id"
@@ -47,9 +47,9 @@ Sp62 = MatrixGroup([
 
 Here is the subgroup lattice, where an edge indicates subconjugacy in $$\text{PGL}_3(\mathbb{C})$$. I haven't computed that this is the same as $$W(E_7)/\pm1$$ subconjugacy in each of these cases.
 
-{% include subgroup_graph.html
+{% include supplementary/subgroup_graph.html
    id="deps-graph"
-   json="/assets/subgroup_lattices/quartics.json"
+   json="/assets/raw_data/subgroup_lattices/quartics.json"
    width="90%"
    height="65vh"
 %}

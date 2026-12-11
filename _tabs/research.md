@@ -5,8 +5,8 @@ order: 2
 math: true
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/publication_list_style.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/research_summary.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/publications.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}">
 
 
 <details class="research-summary">

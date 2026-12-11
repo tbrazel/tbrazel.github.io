@@ -7,7 +7,7 @@ redirect_from:
 
 # Maximally inflected sextics
 
-{% include render_table.html
+{% include supplementary/render_table.html
    columns=site.data.supplementary.wronski.sextic_web_columns
    rows=site.data.supplementary.wronski.sextic_web_rows
    sort_by="id"
