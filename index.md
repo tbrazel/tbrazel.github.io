@@ -6,26 +6,20 @@ math: true
 
 # About
 
-I am a mathematician, working in enumerative algebraic geometry and homotopy theory. This fall, I am an Uhlenbeck Postdoc at the [SLMath program on motivic homotopy theory](https://www.slmath.org/programs/384){:target="_blank"}. Starting in Spring 2027, I will be an Assistant Professor at Vanderbilt University. 
-<!-- I completed my PhD in 2023, co-advised by [Mona Merling](https://www2.math.upenn.edu/~mmerling/){:target="_blank"} and [Kirsten Wickelgren](https://sites.math.duke.edu/~kgw/index.html){:target="_blank"}. -->
+I am an Assistant Professor of mathematics at Vanderbilt University. I did my PhD at the University of Pennsylvania in 2023 with Mona Merling and Kirsten Wickelgren. Before coming to Vanderbilt I was an NSF postdoc at Harvard and a postdoc at [SLMath](https://www.slmath.org/programs/384){:target="_blank"}.
 
 
-> My Harvard email is deactivated - I can be reached at `tbraz@alumni.upenn.edu` in the meantime
-{: .prompt-warning }
+My research is in enumerative algebraic geometry and homotopy theory. More about my research [here](/research/)
 
-My CV is [here](/assets/misc/CV.pdf).
-
-> I am running a [conference on AI and mathematics](https://aimathconference.github.io/) at Santa Cruz in Fall 2026!
-{: .prompt-info }
-
-> With Kirsten Wickelgren I am organizing a [seminar on $\mathbb{A}^1$-enumerative geometry](/26c-a1-seminar) this fall
-{: .prompt-info }
+CV is [here](/assets/misc/CV.pdf).
 
 
 
+
+<!-- 
 ## Mathematical interests
 
-I work primarily in enumerative geometry, which is the science of counting geometric objects satisfying some geometric conditions. My background is in homotopy theory and algebraic geometry. Broadly speaking I like anything in geometry that I can enumerate, solve, and visualize. More about my research [here](/research/)
+I work primarily in enumerative geometry, which is the science of counting geometric objects satisfying some geometric conditions. My background is in homotopy theory and algebraic geometry. Broadly speaking I like anything in geometry that I can enumerate, solve, and visualize. More about my research [here](/research/) -->
 
 <div class="image-row">
   <figure>

@@ -16,10 +16,10 @@ timezone:
 
 title: Thomas Brazelton # the main title
 
-tagline: Postdoc at SLMath # it will display as the subtitle
+tagline: Assistant Professor at Vanderbilt # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
-  Postdoc at SLMath
+  Assistant Professor at Vanderbilt
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
@@ -36,7 +36,7 @@ social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
   name: Thomas Brazelton
-  email: tbraz@alumni.upenn.edu # change to your email address
+  email: thomas.brazelton@vanderbilt.edu # change to your email address
   links:
     # The first element serves as the copyright owner's link
     # - https://twitter.com/username # change to your Twitter homepage

@@ -1,3 +1,9 @@
+- year: 2027
+  semester: "Spring"
+  course_number: "math3300"
+  school: "Vanderbilt"
+  title: "Abstract algebra"
+
 - year: 2026
   semester: "Spring"
   course_number: "math231br"
